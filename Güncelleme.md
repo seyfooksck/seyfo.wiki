@@ -1,0 +1,1 @@
+Proje artık son sürümü kullanmak için sürekli olarak sizi uyaracak son sürüm için kararlı bir yapıda ilerleme yapacak.
